@@ -59,9 +59,9 @@ Portfolio projects:
 - And moree!!
 
 Contact and links:
-- Website: www.deveeditx.me
-- GitHub: https://github.com/deveeditx
-- LinkedIn: https://in.linkedin.com/in/dev-sharma-8160a3392
+- Website: #
+- GitHub: #
+- LinkedIn: #
 - X: #
 - Instagram: #
 - Email: jayeshchoudhary582@gmail.com

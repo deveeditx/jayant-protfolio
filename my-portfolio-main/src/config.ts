@@ -168,7 +168,7 @@ export const config = {
     contact: {
         email: "jayeshchoudhary582@gmail.com",
         github: "#",
-        linkedin: "https://in.linkedin.com/in/dev-sharma-8160a3392",
+        linkedin: "#",
         twitter: "#",
         facebook: "#",
         instagram: "#"
